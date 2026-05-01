@@ -1,0 +1,116 @@
+Numéro d'équipe :
+Lien vers le dépôt GitHub PRIVÉ de votre TP : https://github.com/sara9-git/TP_3_SARA_ADIMI
+Avez-vous invité les correcteurs comme collaborateurs à votre dépôt GitHub (Oui/Non) : Oui
+
+Étudiant 1 :
+    - Nom complet : Sara ADIMI
+    - Numéro de dossier (NI) :  537426396
+    - Estimation du temps de réalisation : 15 h 
+
+Étudiant 2 :
+    - Nom complet :
+    - Numéro de dossier (NI) :
+    - Estimation du temps de réalisation :
+
+
+Fonctionnalités
+----------------
+
+/2 : produit.Produit.__init__
+     Commentaires :
+
+/2 : produit.Produit.mettre_en_vente
+     Commentaires :
+
+/2 : produit.Produit.retirer_de_la_vente
+     Commentaires :
+
+/3 : produit.Produit.vendre
+     Commentaires :
+
+/2 : produit.Produit.__repr__
+     Commentaires :
+
+/3 : produit_alimentaire.ProduitAlimentaire.__init__
+     Commentaires :
+
+/2 : produit_alimentaire.ProduitAlimentaire.__repr__
+     Commentaires :
+
+/3 : produit_artisanal.ProduitArtisanal.__init__
+     Commentaires :
+
+/2 : vendeur.Vendeur.__init__
+     Commentaires :
+
+/1 : vendeur.Vendeur.ajouter_produit
+     Commentaires :
+
+/2 : vendeur.Vendeur.mettre_en_vente
+     Commentaires :
+
+/2 : vendeur.Vendeur.retirer_de_la_vente
+     Commentaires :
+
+/3 : vendeur.Vendeur.enregistrer_vente
+     Commentaires :
+
+/2 : vendeur.Vendeur.produits_en_vente
+     Commentaires :
+
+/15 : Tests unitaires pour chacune des méthodes de la classe vendeur.Vendeur
+     Commentaires :
+
+/2 : marche.Marche.__init__
+     Commentaires :
+
+/3 : marche.Marche.inscrire_vendeur
+     Commentaires :
+
+/2 : marche.Marche.produits_disponibles
+     Commentaires :
+
+/2 : marche.Marche.meilleur_vendeur
+     Commentaires :
+
+/3 : Bouton de réinitialisation dans marche_app.MarcheApp
+     Commentaires :
+
+/4 : marche_app.MarcheApp.reinitialiser
+     Commentaires :
+
+/7 : gestion_fichiers.charger_produits_alimentaires (2 points pour la documentation)
+     Commentaires :
+
+/7 : gestion_fichiers.charger_produits_artisanaux (2 points pour la documentation)
+     Commentaires :
+
+/7 : gestion_fichiers.charger_vendeurs (2 points pour la documentation)
+     Commentaires :
+
+/1.5 : donnees/produits_artisanaux.txt
+     Commentaires :
+
+/1.5 : donnees/vendeurs.txt
+     Commentaires :
+
+/5 : Qualité du code (noms des variables, lisibilité, etc)
+     Commentaires :
+
+
+-------
+
+/4 : Lien du dépôt GitHub PRIVÉ présent et démontrant l'utilisation de Git
+     Commentaires :
+
+
+Pénalités pour non-respect des consignes
+----------------------------------------
+
+
+
+Autres commentaires du correcteur
+---------------------------------
+
+
+Total : /95

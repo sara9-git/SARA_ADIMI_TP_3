@@ -1,0 +1,8 @@
+Tomates cerises|A001|3.50|15|Légumes|True|30/06/2026
+Miel de fleurs sauvages|A002|12.00|6|Épicerie|True|31/12/2027
+Baguette de campagne|A003|2.00|20|Boulangerie|False|18/04/2026
+Carottes|A004|2.50|30|Légumes|True|15/07/2026
+Fromage de chèvre|A005|9.50|8|Fromages|True|25/05/2026
+Pommes golden|A006|4.00|25|Fruits|True|10/06/2026
+Confiture de fraises|A007|6.50|12|Épicerie|False|01/01/2028
+Courgettes|A008|3.00|18|Légumes|True|05/07/2026

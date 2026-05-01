@@ -1,0 +1,5 @@
+Bol en céramique|B001|25.00|4|Céramique|True
+Vase en grès|B002|55.00|3|Céramique|True
+Collier en argent|B003|45.00|2|Argent|True
+Bracelet en bois|B004|18.00|6|Bois|True
+Bougeoir en fer forgé|B005|32.00|5|Fer|False
