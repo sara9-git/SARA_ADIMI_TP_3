@@ -110,8 +110,8 @@ class Vendeur:
 # Exécution des tests
 if __name__ == "__main__":
     print("Début des tests pour la classe Vendeur")
-    # TODO: Ajouter des tests pour toutes les méthodes de la classe Vendeur.
-    #
+
+
     # - Inspirez-vous de la structure des tests déjà présents dans les modules
     #   produit, produit_alimentaire et produit_artisanal.
     # - Créez des objets Vendeur et Produit (fictifs ou réels selon vos besoins).
